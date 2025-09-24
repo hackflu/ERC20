@@ -1,0 +1,7 @@
+ERC20Test:testApproveFunWithOwner() (gas: 156958)
+ERC20Test:testForNonOwnerTransfer() (gas: 12566)
+ERC20Test:testNonOwnerCantMint() (gas: 17571)
+ERC20Test:testOnlyOwnerCanMint() (gas: 69871)
+ERC20Test:testTranferFromUsesAllownace() (gas: 198026)
+ERC20Test:testTranformUsesAllownaceFail() (gas: 167749)
+ERC20Test:testTransferWhereOwnerCanMint() (gas: 126482)
